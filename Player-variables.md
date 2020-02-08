@@ -1,4 +1,4 @@
-**ZHitman3 **contains API for player variables manipulation. 
+**ZHitman3** contains API for player variables manipulation. 
 
 As example ZMovementControl class (ZHitman3 derives from it) implements 2 methods for setup player variables. 
 
