@@ -4,7 +4,9 @@ As example ZMovementControl class (ZHitman3 derives from it) implements 2 method
 
 Reversed variables list bellow
 
-### Boolean
+## Boolean
+
+### Player
 
 m_bChangingClothes
 
@@ -58,7 +60,29 @@ m_bNoTurnStrafeMode
 
 m_bForceFaceCamera - First person camera enabled?
 
-### Float
+### Weapon control
+
+m_bDualActionEnabled
+
+m_bHumanShieldAimModeActive
+
+m_bFireTargetCallBackWait
+
+m_bFireLock
+
+## Integer
+
+### Weapon control
+
+m_iNrAmmoProjectiles
+
+m_iPrevProjectilesInMagazine
+
+m_iProjectilesInMagazine
+
+m_iNumberOfAmmoClips
+
+## Float
 
 m_fInjectingTime
 
@@ -66,13 +90,27 @@ m_fMovementSpeedPrc
 
 m_fTurnToWalkAngle
 
-### Enum (?)
+### Weapons control
+
+m_fTargetDistance
+
+## Enum (?)
+
+### Player
 
 m_eRoomZone
 
 m_eCustomZone
 
-### Possible unused
+## Pointer
+
+### Weapon control
+
+m_pAimLastTarget
+
+## Possible unused
+
+### Player
 
 m_RailInfo.pRailGeom
 
@@ -83,3 +121,9 @@ m_RailInfo.vP2
 m_RailInfo.vP3
 
 m_RailInfo.vColiPt
+
+## Time
+
+### Weapon control
+
+m_ttLastAttackTime
