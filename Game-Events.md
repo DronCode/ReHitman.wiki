@@ -101,7 +101,7 @@ hitman3->sendEvent(eventId, 0, 0);
 * MSG_SOUNDNOTIFYSTARTED
 * MSG_STARTANIMATION
 * MSG_STOPANIMATION
-* MSG_UNLOCKDOOR
+* MSG_UNLOCKDOOR - Works! Just use `hitman3->sendEventWithSTDOBJ(door->m_doorSTD, ev, 0) // (hitman3 + 0x128)`
 * MSG_UPDATEITEMINFO
 * MSG_USEITEM
 * MSG_USEKEYCARD
