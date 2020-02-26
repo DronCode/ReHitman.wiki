@@ -2,7 +2,7 @@
 
 For send event you can send it directly to object or to ZHitman3 instance.
 
-Example:
+**Example:**
 
 ```
 auto eventId = engineDB->getEvent("MSG_GIVEALLITEMS", 0, "ReHitman\\ReHitman.CXX", 0);
