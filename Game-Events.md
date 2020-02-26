@@ -42,7 +42,7 @@ hitman3->sendEvent(eventId, 0, 0);
 * MSG_DOORCLOSED
 * MSG_DRAGEND
 * MSG_DRAGSTART
-* MSG_DROPITEM
+* MSG_DROPITEM (requires "rItem" variable, where it should be passed I don't know 🌵 )
 * MSG_EDITORCALCTABLE
 * MSG_ELEVATOR_LOCATION
 * MSG_ELEVATOR_MOVING
@@ -106,3 +106,19 @@ hitman3->sendEvent(eventId, 0, 0);
 * MSG_USEITEM
 * MSG_USEKEYCARD
 * MSG_USESWITCH
+
+
+### MSG_DROPITEM write up
+
+if none arguments passed crashes at 
+```
+.text:0051E04E mov     eax, [edi]
+.text:0051E050 push    offset aRitem                   ; "rItem"
+```
+
+attempt to get "rItem" variable from somewhere ...
+
+```
+(*(void (__thiscall **)(_DWORD *, const char *, int *))(*a4 + 0x7C))(a4, "rItem", &v40); < a4 is nullptr, also a4 is last //argument (#3, except pThis)
+//member of ZLNKWHANDS
+```
