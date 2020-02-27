@@ -85,7 +85,7 @@ hitman3->sendEvent(eventId, 0, 0);
 * MSG_RELOADWEAPON
 * MSG_REMOVEALLFROMINVENTORY
 * MSG_REMOVEFROMINVENTORYSELECTION
-* MSG_REMOVEITEMFROMINVENTORY
+* MSG_REMOVEITEMFROMINVENTORY - Works partially. See doc for details.
 * MSG_REMOVEOBSERVER
 * MSG_REMOVEWEAPONSFROMINVENTORY
 * MSG_REQUESTGRAYING
@@ -142,3 +142,13 @@ if (pResult)
 // Nothing to do here 🌵 
 }
 ```
+
+### MSG_REMOVEITEMFROMINVENTORY
+
+It works. Usage:
+```
+auto ev = engineDB->getEvent("MSG_REMOVEITEMFROMINVENTORY", 0, "ReHitman.cxx", 0);
+hitman3->sendEvent(ev, (int)itemId, 0);
+```
+
+But it works only for first item. I don't know why.
