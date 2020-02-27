@@ -52,9 +52,9 @@ hitman3->sendEvent(eventId, 0, 0);
 * MSG_ENTERITEMRANGE
 * MSG_FORCEVISIBLE
 * MSG_GETAVAILABLESTATES
-* MSG_GETINVENTORYLIST
-* MSG_GETINVENTORYLIST2
-* MSG_GETINVENTORYLISTPTR
+* MSG_GETINVENTORYLIST - ?
+* MSG_GETINVENTORYLIST2 - ? 
+* MSG_GETINVENTORYLISTPTR - Works. More details in this doc
 * MSG_GETMATPOSFRAMENR
 * MSG_GIVEALLITEMS - gives all available items in the game to player's inventory (can crash sometimes, the unstable thing inside the game)
 * MSG_GIVEITEM
@@ -121,4 +121,24 @@ attempt to get "rItem" variable from somewhere ...
 ```
 (*(void (__thiscall **)(_DWORD *, const char *, int *))(*a4 + 0x7C))(a4, "rItem", &v40); < a4 is nullptr, also a4 is last //argument (#3, except pThis)
 //member of ZLNKWHANDS
+```
+
+### MSG_GETINVENTORYLISTPTR
+
+It works. Usage:
+```
+int pResult = 0;
+auto ev = engineDB->getEvent("MSG_GETINVENTORYLISTPTR", 0, "ReHitman.cpp", 0);
+hitman3->sendEventWithSTDOBJ(reinterpret_cast<ioi::ZSTDOBJ*>(hitman3), ev, &pResult);
+
+if (pResult)
+{
+    ioi::REFTAB32* pRefTab = reinterpret_cast<ioi::REFTAB32*>(pResult);
+    for (int i = 0; i < pRefTab->m_itemsCount; i++)
+    {
+        std::intptr_t* item = ioi::get<std::intptr_t>(pRefTab, i);
+    }
+} else {
+// Nothing to do here 🌵 
+}
 ```
