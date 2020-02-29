@@ -39,4 +39,4 @@ __asm {
 
 **About static variable:** when I'm trying to call the first function with local variable (located on the stack) stack corrupts. I don't know why, but with a static variable, it working well.
 
-_Also, it works with any actor (just place into ecx pointer to ZHM3Actor instead ZHitman3)._
+_Also, it works with any actor (just place ZHM3Actor into ecx pointer instead ZHitman3)._
