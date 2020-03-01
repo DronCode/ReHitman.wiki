@@ -23,9 +23,9 @@ All extracted game files from zip files should be placed in the folder
 
     UnpackedScenes
 
-**Format:**
+**Folder Structure:**
 
-    {GameFolder}/UnpackedScenes/{Mission}/{PackName}
+    Hitman Blood Money/UnpackedScenes/{Mission}/{PackName}
 
 ## EXAMPLES:
 
