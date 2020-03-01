@@ -1,16 +1,26 @@
-# ZIP FREE FREE LOADING
+# ZIP FREE FREE SYSTEM
 
 ## Introduction
 
-In a future release, we will have a completely freed file loader. 
+_In a future release, we will have completely freed the file system. _
 
-What is Zip Free File loading? This is an opportunity to load game files from a pure file system, not from ZIP.
+### What is a Zip Free File System?
 
-**NOTE**: It works only for compressed files. Other files will be loaded from an old path (will be fixed in the future).
+This is an opportunity to get away from IO's original engine design of packing the game files into ZIP files. 
+Glacier Engine currently uses zlib to read them from zip files.
+
+### Benefits of a Zip Free File System
+
+    - Lessened load times (No decompression & easier reads for the engine)
+    - Easier modification for files.
+
+**NOTE**: It works only for compressed game files. Other files will be loaded from an old path (will be fixed in the future).
 
 ## Directory Structure
 
-All unpacked files from zip files should be placed in the folder **UnpackedScenes**
+All extracted game files from zip files should be placed in the folder
+
+    UnpackedScenes
 
 **Format:**
 
@@ -23,7 +33,7 @@ All unpacked files from zip files should be placed in the folder **UnpackedScene
     UnpackedScenes/MXX/MXX_main
 **Loader_Sequence.ZIP** 
 
-    UnpackedScenes/M13/Loader_Sequence
+    UnpackedScenes/MXX/Loader_Sequence
 
 Full path to **Loader_Sequence.GMS** (MXX) will be `UnpackedScenes/MXX/Loader_Sequence/Scenes/MXX/Loader_Sequence.GMS`
 
