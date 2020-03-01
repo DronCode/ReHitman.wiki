@@ -11,7 +11,7 @@ Glacier Engine currently uses zlib to read game files, from packed zip files.
 
 ### Benefits of a Zip Free File System
 
-    - Lessened load times (No decompression & Easier for the engine to read.)
+    - Lessened load times (No compression).
     - Easier modification for users.
        - Don't have to unzip a something to make a modification to it, then zip it back up, etc, etc.
 
