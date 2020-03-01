@@ -35,7 +35,7 @@ All extracted game files from zip files should be placed in the folder
 
     UnpackedScenes/MXX/Loader_Sequence
 
-Full path to **Loader_Sequence.GMS** (MXX) will be 
+Path to **Loader_Sequence.GMS** (MXX):
 
     UnpackedScenes/MXX/Loader_Sequence/Scenes/MXX/Loader_Sequence.GMS
 
