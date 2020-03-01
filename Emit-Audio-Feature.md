@@ -1,6 +1,6 @@
 **NOTE**: This is write up, not complete code (but it works)
 
-The following example is an example from a cut scene in Mission 13 where 47 and Alexander Leland Cayne talk.
+The following example is from a cut scene in Mission 13 where 47 talks to Alexander Leland Cayne as he feeds him into a cremator.
 
 Code:
 
@@ -46,4 +46,4 @@ __asm {
 **Static variable:** When trying to call the first function with a local variable (located on the stack) the stack corrupts.
 I don't know why, but with a static variable, it works.
 
-_Also, it works with any actor (just place ZHM3Actor into ecx pointer instead ZHitman3)._
+_This works with any actor (just place ZHM3Actor into ecx pointer instead ZHitman3)._
