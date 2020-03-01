@@ -14,7 +14,7 @@ Glacier Engine currently uses zlib to read them from zip files.
     - Lessened load times (No decompression & easier reads for the engine)
     - Easier modification for files.
 
-**NOTE**: It works only for compressed game files. Other files will be loaded from an old path (will be fixed in the future).
+**NOTE**: This only works for compressed (IO Packed) game files. All other files will be loaded from the old path (This will be fixed in the future).
 
 ## Directory Structure
 
@@ -35,6 +35,8 @@ All extracted game files from zip files should be placed in the folder
 
     UnpackedScenes/MXX/Loader_Sequence
 
-Full path to **Loader_Sequence.GMS** (MXX) will be `UnpackedScenes/MXX/Loader_Sequence/Scenes/MXX/Loader_Sequence.GMS`
+Full path to **Loader_Sequence.GMS** (MXX) will be 
+
+    UnpackedScenes/MXX/Loader_Sequence/Scenes/MXX/Loader_Sequence.GMS
 
 **NOTE:** If a file is not found, it will be taken from the original ZIP (A notification of this, will be printed to the dev console).
