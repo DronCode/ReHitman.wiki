@@ -2,7 +2,7 @@
 
 ## Introduction
 
-_In a future release, we will have completely freed the file system. _
+ _In a future release, we will have completely freed the file system._
 
 ### What is a Zip Free File System?
 
@@ -11,7 +11,7 @@ Glacier Engine currently uses zlib to read game files, from packed zip files.
 
 ### Benefits of a Zip Free File System
 
-    - Lessened load times (No compression).
+	- Lessened load times (No compression).
     - Easier modification for users.
        - Don't have to unzip a something to make a modification to it, then zip it back up, etc, etc.
 
