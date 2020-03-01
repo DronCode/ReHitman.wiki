@@ -7,16 +7,16 @@ _In a future release, we will have completely freed the file system. _
 ### What is a Zip Free File System?
 
 This is an opportunity to get away from IO's original engine design of packing the game files into ZIP files. 
-Glacier Engine currently uses zlib to read them from zip files.
+Glacier Engine currently uses zlib to read game files, from packed zip files.
 
 ### Benefits of a Zip Free File System
 
-    - Lessened load times (No decompression & easier reads for the engine)
+    - Lessened load times (No decompression & Easier for the engine to read.)
     - Easier modification for files.
 
 **NOTE**: This only works for compressed (IO Packed) game files. All other files will be loaded from the old path (This will be fixed in the future).
 
-## Directory Structure
+## Directory Structure.
 
 All extracted game files from zip files should be placed in the folder
 
