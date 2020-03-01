@@ -5,7 +5,7 @@ The following example is from a cut scene in Mission 13 where 47 talks to Alexan
 Code:
 
 ```
-//Secret dialogue between 47 and wheelchair guy in M13
+// Secret dialogue between 47 and wheelchair guy in M13
 const char* pResourcePath = "M13/Oneliners/WheelchairGuyFedIntoCremator/M13_WGFIC_01WG"; 
 
 auto gameData = ioi::hm3::getGlacierInterface<ioi::hm3::ZHM3GameData>(ioi::hm3::GameData);
@@ -22,7 +22,7 @@ ioi::hm3::ResourceCollection* pResourceCollection = engineDB->m_resourceCollecti
 // Static Variable for resource being used.
 static int pResource = 0;
 
-//ORIGINAL ASSEMBLY CODE
+// ORIGINAL ASSEMBLY CODE
 __asm {
     // --- load ---
     lea ecx, [pResource]
