@@ -31,16 +31,17 @@ All extracted zip files should be placed in the folder:
 
 ## EXAMPLES:
 
-**MXX_main.ZIP**
+### M13
+**M13_main.ZIP**
 
-    UnpackedScenes/MXX/MXX_main
+    UnpackedScenes/M13/M13_main
 
 **Loader_Sequence.ZIP** 
 
-    UnpackedScenes/MXX/Loader_Sequence
+    UnpackedScenes/M13/Loader_Sequence
 
-Path to **Loader_Sequence.GMS** (MXX):
+Full File Path to **Loader_Sequence.GMS** (MXX):
 
-    UnpackedScenes/MXX/Loader_Sequence/Scenes/MXX/Loader_Sequence.GMS
+    UnpackedScenes/M13/Loader_Sequence/Scenes/M13/Loader_Sequence.GMS
 
 **NOTE:** If a file is not found, it will be taken from the original ZIP (A notification of this, will be printed to the dev console).
