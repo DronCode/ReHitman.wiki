@@ -1,9 +1,12 @@
 **NOTE**: This is write up, not complete code (but it works)
 
+The following example is an example of cut feature where 47 and Alexander Leland Cayne talk in Mission 13.
+
 Code:
 
 ```
-const char* pResourcePath = "M13/Oneliners/WheelchairGuyFedIntoCremator/M13_WGFIC_01WG"; //secret dialogue between 47 and wheelchair guy in M13
+//secret dialogue between 47 and wheelchair guy in M13
+const char* pResourcePath = "M13/Oneliners/WheelchairGuyFedIntoCremator/M13_WGFIC_01WG"; 
 
 auto gameData = ioi::hm3::getGlacierInterface<ioi::hm3::ZHM3GameData>(ioi::hm3::GameData);
 auto sysInterface = ioi::hm3::getGlacierInterface<ioi::hm3::ZSysInterfaceWintel>(ioi::hm3::SysInterface);
