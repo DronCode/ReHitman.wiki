@@ -19,19 +19,22 @@ Glacier Engine currently uses zlib to read game files, from packed zip files.
 
 ## Directory Structure.
 
-All extracted game files from zip files should be placed in the folder
+All extracted zip files should be placed in the folder:
 
     UnpackedScenes
 
 **Folder Structure:**
 
-    Hitman Blood Money/UnpackedScenes/{Mission}/{PackName}
+    Hitman Blood Money/UnpackedScenes/{Mission Number}/{PackName}
+    Hitman Blood Money/UnpackedScenes/{HitmanBloodMoney]
+    Hitman Blood Money/UnpackedScenes/{saveandcontinue]
 
 ## EXAMPLES:
 
 **MXX_main.ZIP**
 
     UnpackedScenes/MXX/MXX_main
+
 **Loader_Sequence.ZIP** 
 
     UnpackedScenes/MXX/Loader_Sequence
