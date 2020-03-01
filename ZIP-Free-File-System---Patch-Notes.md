@@ -41,7 +41,7 @@ All extracted zip files should be placed in the folder:
 
     UnpackedScenes/M13/Loader_Sequence
 
-Full File Path to **Loader_Sequence.GMS** (MXX):
+Full File Path to **Loader_Sequence.GMS** (M13):
 
     UnpackedScenes/M13/Loader_Sequence/Scenes/M13/Loader_Sequence.GMS
 
