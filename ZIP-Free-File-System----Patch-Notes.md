@@ -1,4 +1,4 @@
-#ZIP FREE FREE LOADING
+# ZIP FREE FREE LOADING
 
 ## Introduction
 
@@ -16,7 +16,7 @@ All unpacked files from zip files should be placed in the folder **UnpackedScene
 
     {GameFolder}/UnpackedScenes/{Mission}/{PackName}
 
-#EXAMPLES:
+## EXAMPLES:
 
 **MXX_main.ZIP**
 
