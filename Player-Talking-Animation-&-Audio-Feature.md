@@ -1,11 +1,11 @@
 **NOTE**: This is write up, not complete code (but it works)
 
-The following example is an example of cut feature where 47 and Alexander Leland Cayne talk in Mission 13.
+The following example is an example from a cut scene in Mission 13 where 47 and Alexander Leland Cayne talk.
 
 Code:
 
 ```
-//secret dialogue between 47 and wheelchair guy in M13
+//Secret dialogue between 47 and wheelchair guy in M13
 const char* pResourcePath = "M13/Oneliners/WheelchairGuyFedIntoCremator/M13_WGFIC_01WG"; 
 
 auto gameData = ioi::hm3::getGlacierInterface<ioi::hm3::ZHM3GameData>(ioi::hm3::GameData);
@@ -16,10 +16,13 @@ auto hitman3 = gameData->m_Hitman3;
 const int getResourceFromCollection_FuncPtr = 0x004652C0;
 const int attachResourceToEntity_FuncPtr = 0x00464F10;
 const int playVoiceForEntity_FuncPtr = 0x0051F620;
+// Resource Path for Audio Line
 const char* pResourcePath = "M13/Oneliners/WheelchairGuyFedIntoCremator/M13_WGFIC_01WG";
 ioi::hm3::ResourceCollection* pResourceCollection = engineDB->m_resourceCollection;
+// Static Variable for resource being used.
 static int pResource = 0;
 
+//ORIGINAL ASSEMBLY CODE
 __asm {
     // --- load ---
     lea ecx, [pResource]
