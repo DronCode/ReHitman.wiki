@@ -1,7 +1,10 @@
 Welcome to the ReHitman wiki!
 
-[Reversed Player Variables](https://github.com/DronCode/ReHitman/wiki/Player-variables)
+Glacier Engine Documentation
 
-[Game Events](https://github.com/DronCode/ReHitman/wiki/Game-Events)
+* [Game Events](https://github.com/DronCode/ReHitman/wiki/Game-Events)
+* [Player Variables](https://github.com/DronCode/ReHitman/wiki/Player-Variables)
+* [ZGUI Structure](https://github.com/DronCode/ReHitman/wiki/ZGUI-Structurep)
 
-[ZGUI Write-Up](https://github.com/DronCode/ReHitman/wiki/ZGUI-structure-write-up)
+ReHitman's Custom Features
+[Zip Free File System](https://github.com/DronCode/ReHitman/wiki/ZIP-Free-File-System)
