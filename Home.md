@@ -8,4 +8,4 @@ Glacier Engine Documentation
 
 ReHitman's Custom Features
 
-* [Zip Free File System](https://github.com/DronCode/ReHitman/wiki/ZIP-Free-File-System)
+* [ZIP Free File System](https://github.com/DronCode/ReHitman/wiki/ZIP-Free-File-System)
