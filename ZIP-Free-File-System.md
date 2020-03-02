@@ -45,4 +45,9 @@ Full File Path to **Loader_Sequence.GMS** (M13):
 
     UnpackedScenes/M13/Loader_Sequence/Scenes/M13/Loader_Sequence.GMS
 
+### HitmanBloodMoney
+**HitmanBloodMoney.ZIP**
+
+    UnpackedScenes/HitmanBloodMoney/HitmanBloodMoney
+
 **NOTE:** If a file is not found, it will be taken from the original ZIP (A notification of this, will be printed to the dev console).
