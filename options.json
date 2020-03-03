@@ -8,15 +8,15 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "Glacier-Documentation_Emit-Audio-From-Actor.md",
-      "Glacier-Documentation_GameEvents.md",
-      "Glacier-Documentation_HitmanBloodMoney.ini.md",
-      "Glacier-Documentation_PlayerVariables.md",
-      "Glacier-Documentation_Teleport-Location-Points-for-Missions.md",
-      "Glacier-Documentation_ZGUI-Structure.md",
-      "Glacier-Documentation_Scripting-Documentation_MissionScripts.md",
-      "ReHitman-Documentation_VFTable-generator-tool.md",
-      "ReHitman-Documentation_ZIP-Free-File-System.md"
+      "Glacier_Emit-Audio-From-Actor.md",
+      "Glacier_GameEvents.md",
+      "Glacier_HitmanBloodMoney.ini.md",
+      "Glacier_PlayerVariables.md",
+      "Glacier_Teleport-Location-Points-for-Missions.md",
+      "Glacier_ZGUI-Structure.md",
+      "Glacier_Scripting_MissionScripts.md",
+      "ReHitman_VFTable-generator-tool.md",
+      "ReHitman_ZIP-Free-File-System.md"
     ]
   },
   "separator": "_",
