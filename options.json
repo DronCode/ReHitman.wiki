@@ -7,7 +7,16 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "Glacier-Documentation_Emit-Audio-From-Actor.md",
+      "Glacier-Documentation_GameEvents.md",
+      "Glacier-Documentation_HitmanBloodMoney.ini.md",
+      "Glacier-Documentation_PlayerVariables.md",
+      "Glacier-Documentation_Teleport-Location-Points-for-Missions.md",
+      "Glacier-Documentation_ZGUI-Structure.md",
+      "Glacier-Documentation_Scripting-Documentation_MissionScripts.md",
+      "ReHitman-Documentation_VFTable-generator-tool.md",
+      "ReHitman-Documentation_ZIP-Free-File-System.md"
     ]
   },
   "separator": "_",
