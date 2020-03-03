@@ -1,11 +1,16 @@
-Welcome to the ReHitman wiki!
+Welcome to the ReHitman Wiki!
 
-Glacier Engine Documentation
+  * Glacier
+    * [Emit Audio From Actor](./Glacier_Emit-Audio-From-Actor)
+    * [GameEvents](./Glacier_GameEvents)
+    * [HitmanBloodMoney.ini](./Glacier_HitmanBloodMoney.ini)
+    * [PlayerVariables](./Glacier_PlayerVariables)
+    * [Teleport Location Points for Missions](./Glacier_Teleport-Location-Points-for-Missions)
+    * [ZGUI Structure](./Glacier_ZGUI-Structure)
+    * Scripting
+      * [MissionScripts](./Glacier_Scripting_MissionScripts)
 
-* [Game Events](https://github.com/DronCode/ReHitman/wiki/Game-Events)
-* [Player Variables](https://github.com/DronCode/ReHitman/wiki/Player-Variables)
-* [ZGUI Structure](https://github.com/DronCode/ReHitman/wiki/ZGUI-Structurep)
+  * ReHitman
+    * [VFTable generator tool](./ReHitman_VFTable-generator-tool)
+    * [ZIP Free File System](./ReHitman_ZIP-Free-File-System)
 
-ReHitman's Custom Features
-
-* [ZIP Free File System](https://github.com/DronCode/ReHitman/wiki/ZIP-Free-File-System)
