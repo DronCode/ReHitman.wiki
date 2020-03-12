@@ -14,7 +14,7 @@ hitman3->sendEvent(eventId, 0, 0);
 * MSG_ACTIVATEFIREWORKGROUP
 * MSG_ACTIVATEPIANOWIRE
 * MSG_ACTIVE
-* MSG_ADDITEMTOINVENTORY
+* MSG_ADDITEMTOINVENTORY - works. See docs for details 🔨 
 * MSG_ADDOBSERVER
 * MSG_ADDTOINVENTORYSELECTION
 * MSG_CALCMATS
@@ -152,3 +152,12 @@ hitman3->sendEvent(ev, (int)itemId, 0);
 ```
 
 But it works only for first item. I don't know why.
+
+
+### MSG_ADDITEMTOINVENTORY
+
+It works. Usage:
+```
+auto ev = engineDB->getEvent("MSG_ADDITEMTOINVENTORY", 0, __FILE__, 931);
+hitman3->sendEvent(ev, reinterpret_cast<int*>(itemId), 0);
+```
