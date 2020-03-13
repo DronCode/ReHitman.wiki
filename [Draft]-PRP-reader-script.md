@@ -1,6 +1,7 @@
-Just a small draft or .PRP file reader. 
+Just a small draft for a .PRP file reader. 
+What .PRP file's are used for, we are unsure of.
 
-A small part of the format explained but for what this file I don't know. 
+A small part of the format explained. 
 
 ```
 import sys, os, struct
@@ -55,7 +56,9 @@ prpFile = sys.argv[1]
 f = open(prpFile, "rb")
 try:
     header = f.read(0xD)
+	\\If the header does not contain "IOPacked v0.1"
     if header != "IOPacked v0.1":
+		\\Give error, with warning, Wrong File, bad header"
         error("Wrong file. Bad header")
 
     PRPIF = IFTABLE(f)
