@@ -1,0 +1,26 @@
+Little note about how to get access to ZWINDOWS global instance: 
+
+```
+auto ccom = ioi::hm3::getCCOMObjectFromEngineDB(sys->m_engineDataBase);
+ccom->getSTDOBJEntityIdByName("MenuZWindows", &menuZWindows);
+ZWINDOWS* windows = reinterpret_cast<ZWINDOWS*>(ioi::hm3::getSTDOBJById(menuZWindows));
+```
+
+How to show pause menu (works for any mission)
+
+```
+auto gameData = ioi::hm3::getGlacierInterface<ioi::hm3::ZHM3GameData>(ioi::hm3::GameData);
+
+const int sub_568260 = 0x00568260;
+const char* aIngamemenu = "IngameMenu";
+
+__asm {
+    mov     eax, gameData
+    mov     ecx, [eax + 0x0A1C]
+    mov     ecx, [ecx + 0x4]
+    push    1
+    push    aIngamemenu
+    call    sub_568260
+    xor	    eax, eax
+}
+```
