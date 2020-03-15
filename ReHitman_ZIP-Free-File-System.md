@@ -35,7 +35,7 @@ All extracted zip files should be placed in the folder:
 ### M13
 **M13_main.ZIP**
 
-    UnpackedScenes/M13/M13_main
+    UnpackedScenes/M13_Main/M13_Main
 
 **Loader_Sequence.ZIP** 
 
