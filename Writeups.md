@@ -1,3 +1,5 @@
+### Get ZWINDOWS instance
+
 Little note about how to get access to ZWINDOWS global instance: 
 
 ```
@@ -5,6 +7,8 @@ auto ccom = ioi::hm3::getCCOMObjectFromEngineDB(sys->m_engineDataBase);
 ccom->getSTDOBJEntityIdByName("MenuZWindows", &menuZWindows);
 ZWINDOWS* windows = reinterpret_cast<ZWINDOWS*>(ioi::hm3::getSTDOBJById(menuZWindows));
 ```
+
+### Show UI menu in game
 
 How to show pause menu (works for any mission)
 
@@ -42,3 +46,11 @@ Available menus:
 * MissionFailedMenu
 * CreditsEndMenu (credits after M13 completed)
 * CreditsMenu (credits in M13)
+
+### Get top window
+
+```
+typedef int(__thiscall* getTopWindow_t)(ioi::hm3::ZXMLGUISystem*);
+getTopWindow_t getTopWindow = (getTopWindow_t)0x005665E0;
+int pTopWindow = getTopWindow(gameData->m_MenuElements->m_XMLGUISystem));
+```
