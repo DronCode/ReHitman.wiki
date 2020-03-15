@@ -8,6 +8,10 @@ ccom->getSTDOBJEntityIdByName("MenuZWindows", &menuZWindows);
 ZWINDOWS* windows = reinterpret_cast<ZWINDOWS*>(ioi::hm3::getSTDOBJById(menuZWindows));
 ```
 
+And easier way:
+
+```gameData->m_MenuElements->m_XMLGUISystem->getZWindowsSubsystem()```
+
 ### Show UI menu in game
 
 How to show pause menu (works for any mission)
