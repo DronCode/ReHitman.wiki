@@ -32,3 +32,13 @@ typedef int(__thiscall* showUIMenu_t)(ioi::hm3::ZXMLGUISystem*, const char*, int
 showUIMenu_t showUIMenu = (showUIMenu_t)0x00568260;
 showUIMenu(gameData->m_MenuElements->m_XMLGUISystem, "IngameMenu", 1);
 ```
+
+Available menus: 
+
+* IngameMenu - pause menu in mission
+* MissionBriefing
+* TrainingBriefing
+* InventoryMenu
+* MissionFailedMenu
+* CreditsEndMenu (credits after M13 completed)
+* CreditsMenu (credits in M13)
