@@ -1,0 +1,1 @@
+ * Press F3 to launch the ReHitman Debug Menu
