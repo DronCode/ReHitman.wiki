@@ -1,6 +1,6 @@
 **ZHitman3** contains API for player variables manipulation. 
 
-As an example the ZMovementControl class (Which ZHitman3 derives from) implements 2 methods for setting up player variables. 
+As an example the `ZMovementControl` class (Which is derived from `ZHitman3`) implements two methods for setting up player variables. 
 
 A reversed variables list bellow
 
