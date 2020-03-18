@@ -2,7 +2,7 @@
 
 As an example the `ZMovementControl` class (Which is derived from `ZHitman3`) implements two methods for setting up player variables. 
 
-A reversed variables list bellow
+A reversed variables list is below:
 
 ## Boolean
 
