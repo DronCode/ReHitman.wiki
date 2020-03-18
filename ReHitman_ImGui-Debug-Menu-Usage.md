@@ -1,7 +1,7 @@
 # ImGui Debug Menu Usage
 
-## ReHitman has a ImGui Menu used for Debugging.
-* Usage around the Debug menu is outlined below.
+## Our ImGui Menu is used for Debugging.
 
-##   Press F3 to launch the ReHitman Debug Menu
+## Usage
+* Press F3 to launch the ReHitman Debug Menu
 ![ImGui Preview](https://raw.githubusercontent.com/DronCode/ReHitman/master/GitHub/Wiki_Images/ReHitman_ImGui_Preview.png)
