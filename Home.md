@@ -13,6 +13,6 @@
 
 ## ReHitman
  * [Installation Instruction](./ReHitman_Installation-Instructions)
- * [VFTable generator tool](./ReHitman_VFTable-generator-tool)
+ * [Usage](./ReHitman_Usage)
  * [ZIP Free File System](./ReHitman_ZIP-Free-File-System)
-
+ * [VFTable generator tool](./ReHitman_VFTable-generator-tool)
