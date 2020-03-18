@@ -10,7 +10,7 @@
       * [MissionScripts](./Glacier_Scripting_MissionScripts)
   * ReHitman
     * [Installation Instructions](./ReHitman_Installation-Instructions)
-    * [ReHitman Usage](./ReHitman/wiki/ReHitman_Usage)
+    * [Usage](./ReHitman_Usage)
     * [ZIP Free File System](./ReHitman_ZIP-Free-File-System)
     * [VFTable generator tool](./ReHitman_VFTable-generator-tool)
 
