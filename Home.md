@@ -18,5 +18,5 @@
 ### Features
  * [ZIP Free File System](./ReHitman_ZIP-Free-File-System)
 ### Tools
- * [VFTable generator tool](./ReHitman_VFTable-generator-tool)
+ * [VFTable Generator](./ReHitman_VFTable-Generator)
 
