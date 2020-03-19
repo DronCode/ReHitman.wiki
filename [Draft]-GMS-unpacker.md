@@ -1,6 +1,6 @@
 # GMS Unpacker
 
-_The tool to unpack any GMS to the uncompressed RAW file._
+_A tool to unpack any GMS to the uncompressed RAW file._
 
 ## Source Code
 
