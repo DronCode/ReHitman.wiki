@@ -157,4 +157,4 @@ int main(int argc, char** argv)
 
 **Required** : precompiled zlib as DLL.
 
-**Prebuild** : [Dropbox](https://www.dropbox.com/s/skoenv35hdwr0vm/gms_tool.zip?dl=0)
+**Prebuild** : [Dropbox](https://www.dropbox.com/s/b7pwwn4pgfhg5an/gmstool_release_v0.0.1.zip?dl=0)
