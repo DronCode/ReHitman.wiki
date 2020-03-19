@@ -58,3 +58,11 @@ typedef ioi::hm3::ZGUIBase* (__thiscall* GetTopUIWindow_t)(ioi::hm3::ZXMLGUISyst
 GetTopUIWindow_t GetTopUIWindow = (GetTopUIWindow_t)0x005665E0;
 auto window = GetTopUIWindow(gameData->m_MenuElements->m_XMLGUISystem);
 ```
+
+### Close top window
+
+```
+typedef bool(__thiscall* CloseTopWindow_t)(ioi::hm3::ZXMLGUISystem*, int);
+CloseTopWindow_t CloseTopWindow = (CloseTopWindow_t)0x005685C0;
+CloseTopWindow(gameData->m_MenuElements->m_XMLGUISystem, 0);
+```
