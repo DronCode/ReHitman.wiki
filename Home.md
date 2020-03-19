@@ -12,7 +12,11 @@
   * [MissionScripts](./Glacier_Scripting_MissionScripts)
 
 ## ReHitman
+### Usage
  * [Installation Instruction](./ReHitman_Installation-Instructions)
- * [ImGui Debug Menu Usage](./ReHitman_ImGui-Debug-Menu-Usage)
+ * [ImGui Debug Menu](./ReHitman_ImGui-Debug-Menu)
+### Features
  * [ZIP Free File System](./ReHitman_ZIP-Free-File-System)
+### Tools
  * [VFTable generator tool](./ReHitman_VFTable-generator-tool)
+
