@@ -54,7 +54,7 @@ Available menus:
 ### Get top window
 
 ```
-typedef int(__thiscall* getTopWindow_t)(ioi::hm3::ZXMLGUISystem*);
-getTopWindow_t getTopWindow = (getTopWindow_t)0x005665E0;
-int pTopWindow = getTopWindow(gameData->m_MenuElements->m_XMLGUISystem));
+typedef ioi::hm3::ZGUIBase* (__thiscall* GetTopUIWindow_t)(ioi::hm3::ZXMLGUISystem*);
+GetTopUIWindow_t GetTopUIWindow = (GetTopUIWindow_t)0x005665E0;
+auto window = GetTopUIWindow(gameData->m_MenuElements->m_XMLGUISystem);
 ```
