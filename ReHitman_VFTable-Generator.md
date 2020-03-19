@@ -1,6 +1,6 @@
 # VFGEN
 
-Source code of vftable generator tool : 
+Source code of vftable generator: 
 
 ```
 #include <iostream>
