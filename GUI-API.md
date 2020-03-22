@@ -66,3 +66,13 @@ typedef bool(__thiscall* CloseTopWindow_t)(ioi::hm3::ZXMLGUISystem*, int);
 CloseTopWindow_t CloseTopWindow = (CloseTopWindow_t)0x005685C0;
 CloseTopWindow(gameData->m_MenuElements->m_XMLGUISystem, 0);
 ```
+
+### Disable UI and UI hotkeys
+
+```
+auto gui = gameData->m_Gui;
+typedef int(__thiscall* setUIHotkeysState_t)(ioi::hm3::ZGUI*, bool);
+setUIHotkeysState_t setUIHotkeysState = (setUIHotkeysState_t)0x00671560;
+setUIHotkeysState(gui, false); //disable
+setUIHotkeysState(gui, true); //enable
+```
