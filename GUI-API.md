@@ -67,7 +67,7 @@ CloseTopWindow_t CloseTopWindow = (CloseTopWindow_t)0x005685C0;
 CloseTopWindow(gameData->m_MenuElements->m_XMLGUISystem, 0);
 ```
 
-### Disable UI and UI hotkeys
+### Disable/Enable UI and UI hotkeys
 
 ```
 auto gui = gameData->m_Gui;
