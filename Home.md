@@ -7,7 +7,7 @@
  * [HitmanBloodMoney.ini](./Glacier_HitmanBloodMoney.ini)
  * [PlayerVariables](./Glacier_PlayerVariables)
  * [Teleport Location Points for Missions](./Glacier_Teleport-Location-Points-for-Missions)
- * [ZGUI Structure](./Glacier_ZGUI-Structure)
+ * [ZGUI Structure](./Glacier_ZGUI-Structure) and [GUI API](https://github.com/DronCode/ReHitman/wiki/GUI-API)
 ### Scripting
   * [MissionScripts](./Glacier_Scripting_MissionScripts)
 
