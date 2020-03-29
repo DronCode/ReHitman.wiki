@@ -107,6 +107,7 @@ hitman3->sendEvent(eventId, 0, 0);
 * MSG_USEKEYCARD
 * MSG_USESWITCH
 * HitmanAboutToDie - Works! Apply red 'death' filter to screen. Just use  `auto ev = engineDB->getEvent("HitmanAboutToDie", 0, __FILE__, 0); hitman3->sendEvent(ev, 0, 0);`
+* HM3ExplodeBomb - Explode bomd (hitman3->{+12C})(int itemId, int ev)
 
 ### MSG_DROPITEM write up
 
