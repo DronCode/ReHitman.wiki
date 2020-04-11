@@ -33,7 +33,7 @@ hitman3->sendEvent(eventId, 0, 0);
 * MSG_DELETEOBJECT
 * MSG_DESTROYDRAG
 * MSG_DETERMINELNKOBJLOC
-* MSG_DIALOGPLAYING
+* MSG_DIALOGPLAYING - Used in ZHM3DialogControl::ctor as initializer
 * MSG_DISABLECONTROLS - the player will ignore keyboard and mouse input (mouse input will be locked later)
 * MSG_DISCONNECTCUI
 * MSG_DISPINFO
@@ -108,7 +108,8 @@ hitman3->sendEvent(eventId, 0, 0);
 * MSG_USESWITCH
 * HitmanAboutToDie - Works! Apply red 'death' filter to screen. Just use  `auto ev = engineDB->getEvent("HitmanAboutToDie", 0, __FILE__, 0); hitman3->sendEvent(ev, 0, 0);`
 * HM3ExplodeBomb - Explode bomd (hitman3->{+12C})(int itemId, int ev)
- * HM3ExplodeBombNoDelay - Explode bomd without delay (hitman3->{+12C})(int itemId, int ev)
+* HM3ExplodeBombNoDelay - Explode bomd without delay (hitman3->{+12C})(int itemId, int ev)
+* Ready - Unknown event. Used in ZHM3DialogControl::ctor aka `sub_6453B0` and stored into `word_9B13C0`
 
 ### MSG_DROPITEM write up
 
