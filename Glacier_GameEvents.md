@@ -28,7 +28,7 @@ hitman3->sendEvent(eventId, 0, 0);
 * MSG_CONNECTCUI
 * MSG_CUILOCK
 * MSG_CUIUNLOCK
-* MSG_DAMAGE
+* MSG_DAMAGE - send damage to actor (hitman3->{+0x128}(3, _actor, _item)). **not tested yet**
 * MSG_DEACTIVATEPIANOWIRE
 * MSG_DELETEOBJECT
 * MSG_DESTROYDRAG
