@@ -102,7 +102,7 @@ hitman3->sendEvent(eventId, 0, 0);
 * MSG_STARTANIMATION
 * MSG_STOPANIMATION
 * MSG_UNLOCKDOOR - Works! Just use `hitman3->sendEventWithSTDOBJ(door->m_doorSTD, ev, 0) // (hitman3 + 0x128)`
-* MSG_UPDATEITEMINFO
+* MSG_UPDATEITEMINFO - Used in `ZPlayer` class in function at 0x00528480. `ZHitman3` class was derived from `ZPlayer`. `hitman3->{+0x124}(osd, ev, 0)` (need to test it!)
 * MSG_USEITEM
 * MSG_USEKEYCARD
 * MSG_USESWITCH
