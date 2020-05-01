@@ -87,6 +87,15 @@ setUIHotkeysState(gui, false); //disable
 setUIHotkeysState(gui, true); //enable
 ```
 
+### Jump to menu 
+
+Works only in main menu (scene HitmanBloodMoney/HitmanBloodMoney.GMS)
+
+```
+typedef void(__stdcall* UI__SwitchToMenu_t)(const char*, int, int);
+UI__SwitchToMenu_t UI__SwitchToMenu = (UI__SwitchToMenu_t)0x0055E420;
+UI__SwitchToMenu("MainMenu", 0, 1); /// Jump to the main menu. Can avoid profile selector.
+```
 
 ## Add window to stack notes
 
