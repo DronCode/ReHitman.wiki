@@ -59,6 +59,7 @@ Available menus:
 * MissionFailedMenu
 * CreditsEndMenu (credits after M13 completed)
 * CreditsMenu (credits in M13)
+* ControllerLossMenu (empty menu, from PS/XBox port menu)
 
 ### Get top window
 
