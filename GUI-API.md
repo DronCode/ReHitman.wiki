@@ -114,3 +114,5 @@ setUIHotkeysState(gui, true); //enable
 So ZWINDOW* is (ZWINDOW*)((0x4C * _ZXMLGUISystem->field_564) + _ZXMLGUISystem->field_480)
 or (ZWINDOW*)(0x4C * GET_MEMBER_BY_OFFSET(_ZXMLGUISystem, 0x564) + GET_MEMBER_BY_OFFSET(_ZXMLGUISystem, 0x480))
 ```
+
+Notes pack : https://gist.github.com/DronCode/1c4b8b420571fe928b3629f2e3e84517
