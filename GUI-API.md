@@ -86,3 +86,31 @@ setUIHotkeysState_t setUIHotkeysState = (setUIHotkeysState_t)0x00671560;
 setUIHotkeysState(gui, false); //disable
 setUIHotkeysState(gui, true); //enable
 ```
+
+
+## Add window to stack notes
+
+```
+------------------------------------------------------------------------ TOP
+	sub_56B4E0 
+	ECX ZStandardWindow *
+	#1  int*				((int*)(menuEls->m_XMLGUISystem) + 0x3C)
+	#2  int					{ 1 }
+	#3  ZWINDOW*			?
+	#4	int					{ 1 }
+------------------------------------------------------------------------ 
+	sub_566E20
+	ECX int*				((int*)(menuEls->m_XMLGUISystem) + 0x3C)
+	#1	ZStandardWindow*	?
+	#2  int					{ 1 }
+	#3  ZWINDOW*			?
+------------------------------------------------------------------------ BOTTOM
+	sub_566E20
+	ECX ZXMLGUISystem*		{ gameData->menuElements->XMLGUISystem }
+	#1  ZGUIBase*			{ our element }
+	#2  int					{ 1 }
+	#3  ZWINDOW*			{ ? }
+
+So ZWINDOW* is (ZWINDOW*)((0x4C * _ZXMLGUISystem->field_564) + _ZXMLGUISystem->field_480)
+or (ZWINDOW*)(0x4C * GET_MEMBER_BY_OFFSET(_ZXMLGUISystem, 0x564) + GET_MEMBER_BY_OFFSET(_ZXMLGUISystem, 0x480))
+```
