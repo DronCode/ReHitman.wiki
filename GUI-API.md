@@ -41,6 +41,15 @@ showUIMenu_t showUIMenu = (showUIMenu_t)0x00568260;
 showUIMenu(gameData->m_MenuElements->m_XMLGUISystem, "IngameMenu", 1);
 ```
 
+or
+
+```
+typedef int(__thiscall* showUIMenuWithoutSounds_t)(ioi::hm3::ZXMLGUISystem*, const char*, int, int);
+showUIMenuWithoutSounds_t showUIMenuWithoutSounds = (showUIMenuWithoutSounds_t)0x005678F0;
+
+showUIMenuWithoutSounds(gameData->m_MenuElements->m_XMLGUISystem, "IngameMenu", 1, 0));
+```
+
 Available menus: 
 
 * IngameMenu - pause menu in mission
