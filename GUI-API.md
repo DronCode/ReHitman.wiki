@@ -12,6 +12,14 @@ And easier way:
 
 ```gameData->m_MenuElements->m_XMLGUISystem->getZWindowsSubsystem()```
 
+or through static method when ZXMLGUISystem not available:
+
+```
+typedef ioi::hm3::ZWINDOWS*(__thiscall* getZWindows_t)(ioi::hm3::ZHM3GameData*);
+getZWindows_t getZWindows = (getZWindows_t)0x0069D8C0;
+auto zWindows = getZWindows(gameData);
+```
+
 ### Show UI menu in game
 
 How to show pause menu (works for any mission)
