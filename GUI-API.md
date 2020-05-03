@@ -105,6 +105,42 @@ UI__SwitchToMenu_t UI__SwitchToMenu = (UI__SwitchToMenu_t)0x0055E420;
 UI__SwitchToMenu("MainMenu", 0, 1); /// Jump to the main menu. Can avoid profile selector.
 ```
 
+### Find UI element by name
+
+```
+typedef ioi::hm3::ZGUIBase* (__thiscall* sub_5645D0_t)(ioi::hm3::ZHM3MenuElements*, const char*, int);
+sub_5645D0_t sub_5645D0 = (sub_5645D0_t)0x005645D0;
+auto _tfWidget = sub_5645D0(gameData->m_MenuElements, "MissionFailedReason", 0); // Widget
+```
+
+### Set text
+
+```
+typedef void(__thiscall* sub_67A6B0_t)(ioi::hm3::ZGUIBase*, const char*);
+sub_67A6B0_t sub_67A6B0 = (sub_67A6B0_t)0x0067A6B0;
+sub_67A6B0(_tfWidget, "TEST TEXT FROM RE-HITMAN"); // Set text
+```
+
+### Sample usage
+
+```
+typedef ioi::hm3::ZGUIBase* (__thiscall* sub_5645D0_t)(ioi::hm3::ZHM3MenuElements*, const char*, int);
+sub_5645D0_t sub_5645D0 = (sub_5645D0_t)0x005645D0;
+auto _tfWidget = sub_5645D0(gameData->m_MenuElements, "MissionFailedReason", 0); // Widget
+
+typedef void(__thiscall* sub_67A6B0_t)(ioi::hm3::ZGUIBase*, const char*);
+sub_67A6B0_t sub_67A6B0 = (sub_67A6B0_t)0x0067A6B0;
+sub_67A6B0(_tfWidget, "TEST TEXT FROM RE-HITMAN"); // Set text
+
+typedef void(__thiscall* sub_568260_t)(ioi::hm3::ZXMLGUISystem*, const char*, int);
+sub_568260_t sub_568260 = (sub_568260_t)0x00568260;
+sub_568260(gameData->m_MenuElements->m_XMLGUISystem, "MissionFailedMenu", 1);    // Menu on top
+```
+
+result:
+
+![Example](https://media.discordapp.net/attachments/702787504558047364/706490681463537664/unknown.png)
+
 ## Add window to stack notes
 
 ```
