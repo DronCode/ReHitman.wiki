@@ -31,6 +31,7 @@ uint16_t ID;
 };
 ```
 and the game operates IDs. 
+
 2) Event bus system. Most game classes were derived from 4 things: 
 
  * ZSerializationBase - base class for ZSerialization. The implementation of binary serialization/deserialization of objects (used in the content reading system, saves and etc).
