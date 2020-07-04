@@ -6,6 +6,7 @@
     * [PlayerVariables](./Glacier_PlayerVariables)
     * [Teleport Location Points for Missions](./Glacier_Teleport-Location-Points-for-Missions)
     * [ZGUI Structure](./Glacier_ZGUI-Structure)
+    * [TEX Format](./Glacier_TEX_Format)
     * Scripting
       * [MissionScripts](./Glacier_Scripting_MissionScripts)
   * ReHitman
