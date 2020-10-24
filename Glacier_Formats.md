@@ -20,7 +20,7 @@ Formats list :
  * MAT - Materials data, loaded by `ZEngineDataBase::GetMaterialsData`
  * LOC - Localization data, loaded by `ResourceCollection::LoadFile`
  * GMS - Geoms Data, loaded by `ZEngineDataBase::GetGeomsData`
- * BUG - Static data, loaded by `ZEngineDataBase::GetStaticData`
+ * BUF - Static data, loaded by `ZEngineDataBase::GetStaticData`
  * ANM - Animation Headers and other information, loaded by `ZEngineDataBase::GetAnimsData`
 
 Unused, but declared, formats:
