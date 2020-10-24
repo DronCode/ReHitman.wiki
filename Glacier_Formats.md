@@ -1,7 +1,7 @@
 Glacier Formats
 ---------------
 
-Each level's ZIP contains some files contains some useful information for the engine.
+Each level's ZIP contains some files with some useful information for the engine.
 
 That information used and loaded by `ZEngineDataBase` class. 
 
