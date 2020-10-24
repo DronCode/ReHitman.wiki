@@ -3,7 +3,7 @@ Glacier Formats
 
 Each level's ZIP contains some files with some useful information for the engine.
 
-That information used and loaded by `ZEngineDataBase` class. 
+That information is used and loaded by `ZEngineDataBase` class. 
 
 Formats list : 
  * ZGF - Geom Files Data, loaded by `ZEngineDataBase::GetGeomFilesData`
