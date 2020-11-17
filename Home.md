@@ -1,1 +1,0 @@
-### Wiki has been moved to https://github.com/ReGlacier/ReHitman/wiki
